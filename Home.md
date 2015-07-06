@@ -1,6 +1,6 @@
 ## About
 
-This is the fist project of the Udacity's Front-End Web Developer Nanodegree program.
+This is the first project of the Udacity's Front-End Web Developer Nanodegree program.
 
 The purpose of this project was to create a responsive home page for ourselves.
 
