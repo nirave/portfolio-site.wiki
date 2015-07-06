@@ -4,11 +4,6 @@ This is the fist project of the Udacity's Front-End Web Developer Nanodegree pro
 
 The purpose of this project was to create a responsive home page for ourselves.
 
-## Origins
-
-This is based on Udacity's core resume code located at:  
-https://github.com/udacity/frontend-nanodegree-resume  
-
 ## Courses
 
 This is based on three courses from Udacity:  
